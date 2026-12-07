@@ -1,0 +1,132 @@
+🎨 DevFolio Frontend
+
+A responsive portfolio website for a UI/UX designer, built with **React and Vite**. DevFolio presents professional information, skills, experience, education, projects, and blog content, with a protected dashboard for portfolio management.
+
+📸 Screenshots
+
+Add real screenshots of the implemented application to the `screenshots/` directory.
+
+| Page | Preview |
+|---|---|
+| Home — Light Mode | `screenshots/home-light.png` |
+| Home — Dark Mode | `screenshots/home-dark.png` |
+| Blog Listing | `screenshots/blog-list.png` |
+| Blog Detail | `screenshots/blog-detail.png` |
+| Dashboard | `screenshots/dashboard.png` |
+
+Once the images are committed, display them using Markdown:
+
+```md
+![Home — Light Mode](screenshots/home-light.png)
+```
+
+✨ Features
+
+- Responsive portfolio homepage
+- Profile, skills, experience, and education sections
+- Project showcase
+- Blog listing and detail pages
+- Light and dark themes
+- Protected dashboard routes
+- Portfolio content management through the backend API
+- Reusable UI components
+- Loading, error, and empty states, where implemented
+
+🛠️ Tech Stack
+
+- React
+- Vite
+- JavaScript (ES6+)
+- React Router
+- CSS3
+- Django REST Framework API integration
+- Fetch API or Axios, depending on implementation
+
+Only retain libraries and features that are actually present in the project.
+
+🚀 Getting Started
+
+Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+- Running DevFolio backend API
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/devfolio-frontend.git
+cd devfolio-frontend
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Configure environment variables
+
+Create a `.env` file in the frontend root directory:
+
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8000/api
+```
+
+Use the API base URL configured by your backend. Never put private credentials or secrets in frontend environment variables.
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite, usually:
+
+`http://localhost:5173/`
+
+5. Build for production
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+🗂️ Application Pages
+
+The application is designed around these main sections:
+
+- Home
+- Projects
+- Blog
+- Blog Details
+- Administrator Login
+- Dashboard
+- Profile Management
+- Skills Management
+- Experience Management
+- Education Management
+- Project Management
+- Blog Management
+
+Actual routes and protected access requirements should match the React Router configuration.
+
+🎨 Design Direction
+
+The interface aims to present a professional designer portfolio with a clear content hierarchy and responsive layouts.
+
+The design documentation should reflect the implemented visual direction, including:
+
+- Typography and information hierarchy
+- Consistent spacing and alignment
+- Reusable UI components
+- Accessible colour contrast
+- Light and dark theme support
+- Responsive desktop, tablet, and mobile layouts
+
+*Designed and developed as part of my full-stack development learning journey.*
