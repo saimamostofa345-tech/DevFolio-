@@ -1,1 +1,124 @@
+🚀 DevFolio Backend
 
+A RESTful API built with **Django and Django REST Framework** to power a dynamic UI/UX designer portfolio. It supports profile, skills, experience, education, projects, blog content, and protected dashboard management.
+
+✨ Features
+
+- Dynamic profile and portfolio content management
+- Skills, experience, education, and project management
+- Blog listing and detail APIs
+- Blog view counter
+- Authentication and role-based permissions
+- Protected dashboard management endpoints
+- Pagination and filtering, where configured
+- API request throttling
+- Django Admin integration
+- Serializer-based input validation
+
+🛠️ Tech Stack
+
+- Python
+- Django
+- Django REST Framework
+- SQLite (local development)
+- PostgreSQL (recommended for production)
+- Environment-based configuration
+
+📁 Project Setup
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/devfolio-backend.git
+cd devfolio-backend
+```
+
+2. Create a virtual environment
+
+**Windows**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**macOS / Linux**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Configure environment variables
+
+Create a `.env` file in the backend root directory:
+
+```env
+SECRET_KEY=your-secret-key
+DEBUG=True
+ALLOWED_HOSTS=127.0.0.1,localhost
+DATABASE_URL=
+FRONTEND_URL=http://localhost:5173
+```
+
+Ensure these variables match your Django settings. Never commit real secret keys or production credentials.
+
+5. Apply database migrations
+
+```bash
+python manage.py migrate
+```
+
+Run `makemigrations` only when you have created or changed models and need to generate migration files:
+
+```bash
+python manage.py makemigrations
+```
+
+6. Create an administrator
+
+```bash
+python manage.py createsuperuser
+```
+
+7. Start the development server
+
+```bash
+python manage.py runserver
+```
+
+API base URL: `http://127.0.0.1:8000/api/`
+
+Django Admin: `http://127.0.0.1:8000/admin/`
+
+🔐 Authentication & Permissions
+
+The API is designed to provide public read access to portfolio content while restricting management operations to authorized administrators.
+
+The actual authentication method, permission classes, and endpoint access rules depend on the project's Django REST Framework configuration.
+
+📰 Blog View Counter
+
+The blog detail API supports a view-counting strategy. The intended implementation is to increment views on qualifying detail requests, rather than on list requests.
+
+For reliable concurrent updates, Django's `F()` expressions can be used. The exact counting behavior should be documented according to the implemented code.
+
+⚡ API Documentation
+
+Base URL: `/api/`
+
+Document the actual endpoints from the project's URL configuration and include their HTTP methods, authentication requirements, and permissions.
+
+🧪 Testing
+
+Run the Django test suite:
+
+```bash
+python manage.py test
+```
+
+Recommended test coverage includes models, serializers, permissions, API access, view counting, and throttling.
